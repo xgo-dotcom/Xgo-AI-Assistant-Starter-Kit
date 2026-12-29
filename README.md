@@ -1,6 +1,6 @@
-# Xgo AI Assistant Starter Kit — US$49 one-off
+# Xgo AI Assistant Starter Kit — US$49 subscription
 
-**Version: 1.3.2**  •  **Price: US$49 one-off**  •  Works offline, no account needed
+**Version: 1.3.2**  •  **Price: US$49 subscription**  •  Works offline, no account needed
 
 ## What's new in v1.3.2 (Dec 2026)
 
@@ -116,7 +116,7 @@ kit still runs in offline demo mode.
 Honest limits: this kit does **not** beat Gemini on raw capability,
 model size, or scale. Gemini is a far bigger system. Xgo wins on
 being small, simple, readable, and yours — an offline demo, a
-one-off price, no subscription, and the choice of OpenAI, Anthropic,
+subscription price, subscription only, and the choice of OpenAI, Anthropic,
 or Gemini with your own key. Live Gemini answers cost whatever Google
 charges under your account, and they need the internet.
 
@@ -138,7 +138,7 @@ charges under your account, and they need the internet.
 
 ## Price
 
-US$49 one-off for this starter kit, for your own use.
+US$49 subscription for this starter kit, for your own use.
 
 ## Speed — quicker response time
 
@@ -150,7 +150,7 @@ US$49 one-off for this starter kit, for your own use.
 ## How Xgo compares with the big platforms — honestly
 
 - **Simple:** single-file or standard-library code a buyer can read, edit, and run on their own computer. No hidden service, no black box, no 100-file install.
-- **Offline demo, no subscription:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
+- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
 - **Yours to keep:** the files are the buyer's to run and change. No account to be locked out of, no platform change that takes a feature away overnight.
 - **Honest limits, in writing:** every pack says what it does not do.
 
@@ -171,3 +171,12 @@ We do **not** claim to outperform Grok / xAI, OpenAI, Google Gemini, or any big 
 - How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
